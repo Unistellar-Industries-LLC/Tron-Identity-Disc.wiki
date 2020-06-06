@@ -1,0 +1,36 @@
+==V1 Kit Includes==
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} 30 LED (White) [[https://lh3.googleusercontent.com/-szhi3jTqibk/TXUqecH0coI/AAAAAAAAAIE/5ilES29llQ4/s320/leddatasheet.png|datasheet]]
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} 32 LED (Color of your choice) [[https://lh3.googleusercontent.com/-szhi3jTqibk/TXUqecH0coI/AAAAAAAAAIE/5ilES29llQ4/s320/leddatasheet.png|datasheet]]   {{http://www.giftsalacarte.com/order/images/checkbox.gif}}
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} Arduino Nano 3.0 [[http://www.google.com/url?sa=t&source=web&cd=1&ved=0CCYQFjAA&url=http%3A%2F%2Fwww.arduino.cc%2Fen%2FMain%2FArduinoBoardNano&ei=hCt1TZTdEsG88gbcxaGBDw&usg=AFQjCNHf4gRJ0rok4QigOu2V5X4uw12cPA&sig2=59xN4N27qRTZbiwiG1twlA|datasheet]] with ATmega168 [[http://www.atmel.com/dyn/products/product_card.asp?part_id=3303|datasheet]] (changing to ATmega328 [[http://www.atmel.com/dyn/products/product_card.asp?part_id=4720|datasheet]] on or after 4/30/2011)
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} LiPo Battery Balancing Charger [[http://www.e-fliterc.com/Products/Default.aspx?ProdID=EFLC3110|datasheet]]
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} AC to 12VDC, 1.5-Amp Power Supply [[http://www.e-fliterc.com/Products/Default.aspx?ProdID=EFLC4000|datasheet]]
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} LiPo 2S 7.4V 200mAh 15C Battery Pack [[http://manuals.hobbico.com/gpm/gpmp0800-0831-manual-v1_2.pdf|datasheet]] with LiPo Battery Safety Sheet [[http://www.towerhobbies.com/help/ama_lipo/index.html|electronic version]]
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} Balancer Charging Extension Cable
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} DPDT Submini Slide Switch [[http://www.radioshack.com/product/index.jsp?productId=2062491|datasheet]]
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} 15 Arduino Jumper Cables (male to female) (changing to Female Crimp Pins on/after 3/8/2011)
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} 20 AWG wire 10 feet (changed to 22 AWG 10 feet on 3/8/2011) (changed to 24 AWG 4 pairs 6 feet on 4/30/2011)
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} 20 AWG heat shrink tubing (3 feet)
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif|}} 100 ohm resistor
+
+==Optional Accessories==
+{{http://www.giftsalacarte.com/order/images/checkbox.gif}} {{http://www.giftsalacarte.com/order/images/checkbox.gif}} New Identity Disc {{http://www.giftsalacarte.com/order/images/checkbox.gif}}
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif}} {{http://www.giftsalacarte.com/order/images/checkbox.gif}} Clear-cast C ring(s) {{http://www.giftsalacarte.com/order/images/checkbox.gif}}
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif}} {{http://www.giftsalacarte.com/order/images/checkbox.gif}} Clear-cast epoxy blade
+{{http://www.giftsalacarte.com/order/images/checkbox.gif}}
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif}} {{http://www.giftsalacarte.com/order/images/checkbox.gif}} USB cable
+
+{{http://www.giftsalacarte.com/order/images/checkbox.gif}} Free hexagon fabric sample
