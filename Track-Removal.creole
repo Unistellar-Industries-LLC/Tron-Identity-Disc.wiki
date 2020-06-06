@@ -1,0 +1,14 @@
+==Track Removal==
+//Estimated completion time: 45 minutes//
+
+1. First, pop out the existing plastic piece from inside starting at an end and working your way down using the various slots in the track to get access. 
+
+{{https://lh3.googleusercontent.com/-Ez_2h6-2ssI/TYC9N2dL0YI/AAAAAAAAALE/HBfLB4yx_ek/s320/IMG_3013.JPG|Remove Factory C-Ring}}
+
+2. Don't try to pull the piece out if you intend to keep it - there is a weak spot where the two LEDs used to fit.
+
+{{https://lh6.googleusercontent.com/-1l0dKRJNnyw/TYDAkYGEzOI/AAAAAAAAALU/LuNCERiNcdo/s320/IMG_3014.JPG|Track With No C-Ring}}
+
+3. Front half track removed.  Keep the cutting disc parallel to the disc surface and be mindful of where the other side of the cutting disc is... the material for the face of the disc is not super thick.
+
+{{https://lh4.googleusercontent.com/-0mMHyKM8f7Y/TYDAuA-f6YI/AAAAAAAAALY/OZOmhulGk2k/s320/IMG_3016.JPG|Track Removed}}
