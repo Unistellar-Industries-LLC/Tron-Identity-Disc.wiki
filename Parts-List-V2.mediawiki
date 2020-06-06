@@ -1,0 +1,5 @@
+This is still being determined... you definitely have the V1 kit and are here by mistake!
+==V2 Additions==
+Extra Arduino Nano
+Pair of JST Plug with 10cm Leads, Male and Female (for front half to connect to back half)
+Additional resistors (various ohmage)
