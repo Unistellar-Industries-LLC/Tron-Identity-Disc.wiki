@@ -1,0 +1,47 @@
+==Post Removal==
+//Estimated time for completion: 1 hour//
+
+1. Remove your disc from the retail package
+
+{{https://lh4.googleusercontent.com/-FBHrHci3vBQ/TX5EswLSf6I/AAAAAAAAAKY/tFHexn2H74s/s320/IMG_2993.JPG|Unmodded Disc}}
+
+2. Locate and remove the 6 screws and battery door cover screw.  I recommend you store the screws in a plastic ziploc bag so you don't lose them.
+
+[[https://lh6.googleusercontent.com/-TOUqFDk1_lY/TX5EtKjLs3I/AAAAAAAAAKc/-Kz-Ih5yaqU/s1600/IMG_2994_Highlighted.jpg|{{https://lh6.googleusercontent.com/-TOUqFDk1_lY/TX5EtKjLs3I/AAAAAAAAAKc/-Kz-Ih5yaqU/s320/IMG_2994_Highlighted.jpg|Opening Disc}}]]
+
+3. Remove the battery door and the 6 batteries.  
+
+{{https://lh5.googleusercontent.com/-1okXm_bI9Fg/TX5GdoyYrPI/AAAAAAAAAKo/Cot4J3XDink/s320/IMG_3002.JPG|Removing Batteries}}
+
+4. The batteries need to be gently pried out using a small slotted screwdriver and properly stored or disposed of.
+
+{{https://lh3.googleusercontent.com/-D8V80SonZLI/TX5ZCzXhcSI/AAAAAAAAAKs/CivSUl2NlYk/s320/IMG_3004.JPG|Batteries Removed}}
+
+5. Turn the disc over and remove the top half (pry your fingers gently between the blade and the top half).
+
+{{https://lh6.googleusercontent.com/-fM3loume_Wk/TX5Et91MINI/AAAAAAAAAKg/c4wXP6mP1fY/s320/IMG_2995.JPG|Test}}
+
+5a. In the case of Kevin Flynn's disc you will need to set aside some black construction paper pieces at this point.
+
+6. Dislodge the 6 LED's from the plastic blade (blue above).
+6a. Remove the plastic blade (blue in this picture) from the back of the disc.
+6b. If you are reusing your blade you must cut the flanges off at some point with a box cutter.
+
+7. Remove the 5 screws highlighted and set the plastic switch (pictured in the middle) aside (preferably in a plastic ziploc).
+
+[[https://lh4.googleusercontent.com/-kfk-K2QEG6o/TX5EuUl8xzI/AAAAAAAAAKk/Q5xJUC1gIrI/s1600/img_2996_highlighted.jpg|{{https://lh4.googleusercontent.com/-kfk-K2QEG6o/TX5EuUl8xzI/AAAAAAAAAKk/Q5xJUC1gIrI/s320/img_2996_highlighted.jpg|Internal Screws}}]]
+
+8. Disconnect the 4 wires at the battery compartment. 
+8a. Lift up the main PCB so you can cut the tactile switch wires as close as possible. 
+8b. Remove the tactile switch at the top and cut the two leads as close to the PCB as possible (we will be reusing this switch).
+8c. Remove the impact sensor, PCB, speaker, and LEDs as a harness.
+
+{{https://lh6.googleusercontent.com/-MqPuTang1H0/TX6Poh1ddaI/AAAAAAAAAK0/7BGJHxfT42c/s320/IMG_2999.JPG|Wire Harness}}
+
+9. Using the cut-off disc, carefully cut each of these flush.  Be conscious of where the other end of the cutting disc is at all times.  Try to find an angle that leaves you parallel to the disc surface when cutting (sometimes it means removing another post before you can remove the one you picked to tackle). In a few cases this isn't possible you can simply sand it to oblivion. Wearing safety goggles and adequate lighting is a must.
+
+[[https://lh3.googleusercontent.com/-doUkbE-ETwY/TYD8AiX8cfI/AAAAAAAAALc/LxoYViZ1LuA/s1600/img_3007_andindexhole.jpg|{{https://lh3.googleusercontent.com/-doUkbE-ETwY/TYD8AiX8cfI/AAAAAAAAALc/LxoYViZ1LuA/s320/img_3007_andindexhole.jpg|Post Removal}}]]
+
+10. This is what the back half of your disc should look like when finished with this article.
+
+[[https://lh6.googleusercontent.com/-m4tO3sXVGsg/TYC9uf78-uI/AAAAAAAAALI/3Qi1dQ0ljs8/s1600/IMG_3008.JPG|{{https://lh6.googleusercontent.com/-m4tO3sXVGsg/TYC9uf78-uI/AAAAAAAAALI/3Qi1dQ0ljs8/s320/IMG_3008.JPG|Posts Removed}}]]
