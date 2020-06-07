@@ -1,0 +1,16 @@
+==Charger==
+//Estimated completion time: 5 minutes//
+
+The only thing I did with the charger is remove the alligator clips and leads since they are an unnecessary hazard.  
+
+[[http://4.bp.blogspot.com/-TOmG-XZaYZ0/TV7oZccDfGI/AAAAAAAAAG8/H2ynQ87sNgc/s1600/IMG_2870.JPG|{{http://4.bp.blogspot.com/-TOmG-XZaYZ0/TV7oZccDfGI/AAAAAAAAAG8/H2ynQ87sNgc/s320/IMG_2870.JPG|Alligator Clips}}]]
+
+To prepare the charger, remove the 4 screws from the bottom.  Do NOT remove the sticker on the side, rather use it as a hinge (so you don't void the warranty).  The PCB drops out fairly easily.  Follow the lead wires to their connection points.  They attach to the other side of the PCB and you can unfold/bend them around to get a closer cut.  Once you have them cut and separated you can put a little hot-melt glue on the ends to ensure no short-circuits.
+
+[[http://2.bp.blogspot.com/-uO6aTgLX4LE/TV7oZ34L26I/AAAAAAAAAHA/3BQfCU_IB1w/s1600/IMG_2873.JPG|{{http://2.bp.blogspot.com/-uO6aTgLX4LE/TV7oZ34L26I/AAAAAAAAAHA/3BQfCU_IB1w/s320/IMG_2873.JPG|Charger}}]]
+
+Place the PCB back in the housing and close it up.  Don't forget the 4 screws!
+
+Some people have attached the charger to the display stand.  If you want to do this I would ensure that there is space for good airflow on the bottom.  It may also be helpful to see the charge status LEDs.  You can also consider adhering the end of the balancing cable to the charger and then just attaching/detaching it to the disc when charging is needed.
+
+I also don't recommend leaving it unattended while charging.  It charges pretty quick (15-20 minutes).
