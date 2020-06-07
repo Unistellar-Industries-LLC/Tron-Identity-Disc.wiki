@@ -1,0 +1,10 @@
+==Install C-Ring==
+//Estimated completion time: 30 minutes//
+
+The C-rings we sell (or the factory C-ring for that matter) should be an exact fit for the routed (back) or existing (front) tracks.  Trim any extra material off and lay the ribbed side down into the track.  The C-ring should make contact with your flat work surface all the way around.  This should result in raised ribs of the C-ring being flush with the rest of the disc.
+
+[[http://1.bp.blogspot.com/-WCF3qv1hyWw/Tcfwqy_t3iI/AAAAAAAAANQ/TUb928yP9-E/s1600/IMG_3248.JPG|{{http://1.bp.blogspot.com/-WCF3qv1hyWw/Tcfwqy_t3iI/AAAAAAAAANQ/TUb928yP9-E/s320/IMG_3248.JPG|Inner C-Ring Installed}}]]
+
+I am currently recommending [[http://www.loctiteproducts.com/p/pl_seal_rf/overview/Loctite-PL-Polyurethane-Roof-&-Flashing-Sealant.htm|Loctite® PL® Polyurethane Roof & Flashing Sealant]] which has an excellent grip, good curing time, and good working time.  It is opaque so you get a nice crisp light edge from the C-ring even if the track is not laser-accurate.  It is somewhat elastic which is preferred to the black hot-melt glue we used in the past because once there is some torsion to loosen the hot-melt glue it comes dislodged.
+
+[[http://2.bp.blogspot.com/-tB2GGDrMCUw/TclV6JHk6sI/AAAAAAAAANc/GYnv_lyF29Q/s1600/IMG_3265.JPG|{{http://2.bp.blogspot.com/-tB2GGDrMCUw/TclV6JHk6sI/AAAAAAAAANc/GYnv_lyF29Q/s320/IMG_3265.JPG|Inner C-Ring Sloped}}]]
