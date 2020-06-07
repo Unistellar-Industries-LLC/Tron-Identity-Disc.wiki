@@ -1,0 +1,11 @@
+To minimize the number of wires and connections (and thus hopefully reducing the overall complexity of the project) we are using the LED Scanning technique much like your computer monitor.  This relies on the visual phenomenon called [[http://en.wikipedia.org/wiki/Persistence_of_vision|Persistence of Vision]].
+
+Basically only one of the LEDs is illuminated at any one time but we cycle through them so fast (900 times a second) they all appear illuminated constantly to your naked eye.  This will produce additional phenomenon when video recorded (so this is obviously not employed by Disney in Tron: Legacy) but exhibits some cool/desirable effects when moving in the darkness.
+
+Because only one LED is illuminated at a time we can target the LEDs in a matrix or array consisting of row wires and column wires.  We also use the fact that LEDs only illuminate when the flow of current is in a particular direction (polarity) so we actually get two (2) LEd's for each column (one forward facing, one backward facing to the current).
+
+[[http://3.bp.blogspot.com/-AZM5xdns8Rc/TVtGbZVAZuI/AAAAAAAAAGc/QSdb2fyVMiM/s1600/concept+schematic.png|{{http://3.bp.blogspot.com/-AZM5xdns8Rc/TVtGbZVAZuI/AAAAAAAAAGc/QSdb2fyVMiM/s400/concept+schematic.png}}]]
+
+As you can see this is far simpler than the alternative of 62 individual LED's - even with a common ground that is still almost 4 times as many IO ports that we have available on the microcontroller we selected.  Also, with more LED's, the current draw goes up and the battery life goes down.
+
+One drawback is that the scanning makes the LED's look slightly dimmer than they would be if they were constantly illuminated.  One method we are researching currently is adding filter capacitors in parallel with each LED (currently testing the 200 mF electrolytic variety which we can obtain very inexpensively).
