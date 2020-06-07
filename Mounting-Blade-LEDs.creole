@@ -1,0 +1,33 @@
+[[http://1.bp.blogspot.com/_zoE0Lj-glSA/TUbhtIBI37I/AAAAAAAAAEg/_YCw9hZfEHQ/s1600/IMG_2765.JPG|{{http://1.bp.blogspot.com/_zoE0Lj-glSA/TUbhtIBI37I/AAAAAAAAAEg/_YCw9hZfEHQ/s320/IMG_2765.JPG}}]]
+
+*Gluing these to the inside of the blade seems to work best.  This is using E-6000 (not hot-melt glue which works initially but then they pop off).
+*I was only able to do about 1/8th of the blade at a time in order to use gravity to hold them in place.  Another method I want to try is using a cardboard cutout slightly smaller than the inside of the blade for the LED's to rest on.
+*We are doing one LED every 2 of the raised ribs on the blade (pretty easy to eyeball).
+
+[[http://1.bp.blogspot.com/_zoE0Lj-glSA/TUgkbIKhsqI/AAAAAAAAAEw/hP8SAXH0PGE/s1600/IMG_2783.JPG|{{http://1.bp.blogspot.com/_zoE0Lj-glSA/TUgkbIKhsqI/AAAAAAAAAEw/hP8SAXH0PGE/s320/IMG_2783.JPG}}]][[http://3.bp.blogspot.com/_zoE0Lj-glSA/TUgkzIvhXBI/AAAAAAAAAFE/Al2oY8CeaJk/s1600/IMG_2786.JPG|{{http://3.bp.blogspot.com/_zoE0Lj-glSA/TUgkzIvhXBI/AAAAAAAAAFE/Al2oY8CeaJk/s320/IMG_2786.JPG}}]]
+
+*Alternating between anode and cathode with the row wire for the first 15 LED's (8 columns)
+
+[[http://3.bp.blogspot.com/_zoE0Lj-glSA/TUwe3FUSOdI/AAAAAAAAAFI/1VM9bTSlZYo/s1600/IMG_2798.JPG|{{http://3.bp.blogspot.com/_zoE0Lj-glSA/TUwe3FUSOdI/AAAAAAAAAFI/1VM9bTSlZYo/s320/IMG_2798.JPG}}]][[http://1.bp.blogspot.com/_zoE0Lj-glSA/TUwe31hOH1I/AAAAAAAAAFM/3ukIoLBdQxM/s1600/IMG_2800.JPG|{{http://1.bp.blogspot.com/_zoE0Lj-glSA/TUwe31hOH1I/AAAAAAAAAFM/3ukIoLBdQxM/s320/IMG_2800.JPG}}]]
+
+*Other half (second row wire) same pattern as the first where we left off with the first row wire
+
+[[http://2.bp.blogspot.com/-H4aN_tc-nAc/TVqaRjexU0I/AAAAAAAAAGM/9s08cvr24qY/s1600/IMG_2856.JPG|{{http://2.bp.blogspot.com/-H4aN_tc-nAc/TVqaRjexU0I/AAAAAAAAAGM/9s08cvr24qY/s320/IMG_2856.JPG}}]]
+
+*The blade is all wired up ready for the microcontroller.  There are 8 loose leads waiting for connections.
+
+[[http://2.bp.blogspot.com/-jcaJiSgnbT4/TaiD3ZCfAVI/AAAAAAAAAMM/xMextcFgaZs/s1600/Sketch_bb.png|{{http://2.bp.blogspot.com/-jcaJiSgnbT4/TaiD3ZCfAVI/AAAAAAAAAMM/xMextcFgaZs/s320/Sketch_bb.png}}]]
+
+*Component layout (Fritzing doesn't like curves)
+*Fritzing only has a 9V battery so that is for illustration only!
+*Charging cable and inner rings are not yet depicted!
+
+[[http://4.bp.blogspot.com/-Ax97_0tqtng/TaiD4dXwVuI/AAAAAAAAAMQ/YSaLewX3oaM/s1600/Sketch_schem.png|{{http://4.bp.blogspot.com/-Ax97_0tqtng/TaiD4dXwVuI/AAAAAAAAAMQ/YSaLewX3oaM/s320/Sketch_schem.png}}]][[http://3.bp.blogspot.com/-MBfyBdqiKOE/TVtPPcYPC6I/AAAAAAAAAGo/uLZPbgg3pfE/s1600/wiring.png|{{http://3.bp.blogspot.com/-MBfyBdqiKOE/TVtPPcYPC6I/AAAAAAAAAGo/uLZPbgg3pfE/s320/wiring.png}}]]
+
+*Schematic from Fritzing program (auto-routing)
+*Connections close-up overlaid on the actual Nano board
+**NOTE: I do not depict the 100 ohm resistor in series with the battery and switch to the Vin
+
+[[http://2.bp.blogspot.com/-xk4GDkwMgFA/TVqaSFPPqUI/AAAAAAAAAGQ/oM_UnbJXcpU/s1600/IMG_2857.JPG|{{http://2.bp.blogspot.com/-xk4GDkwMgFA/TVqaSFPPqUI/AAAAAAAAAGQ/oM_UnbJXcpU/s320/IMG_2857.JPG}}]]
+
+*Opaque (black) construction paper to keep the front LED's from bleeding to the back or blade.
