@@ -1,0 +1,16 @@
+== Mounting Inner LEDs==
+//Estimated completion time: TBD//
+
+1. Click on this image and print it using PhotoShop or Paint Shop Pro as a template for mounting the LEDs (if you print it from your browser the scale will be off most likely).
+
+[[https://lh3.googleusercontent.com/-JMmSH74cbY0/TYOY6QJOsRI/AAAAAAAAALo/dwFHHdJ6-wc/s1600/innerclayout.png|{{https://lh3.googleusercontent.com/-JMmSH74cbY0/TYOY6QJOsRI/AAAAAAAAALo/dwFHHdJ6-wc/s320/innerclayout.png}}]]
+
+2. Mounting these with clear hot-melt glue worked well.  They have a wide dispersement angle (120°) so it is pretty forgiving.  You have to fudge it a bit around the DPDT switch but there should be room between the LEDs for the charging connector.
+
+[[http://1.bp.blogspot.com/_zoE0Lj-glSA/TVAHE1VsSXI/AAAAAAAAAFQ/rL1kDKkheDo/s1600/IMG_2809.JPG|{{http://1.bp.blogspot.com/_zoE0Lj-glSA/TVAHE1VsSXI/AAAAAAAAAFQ/rL1kDKkheDo/s320/IMG_2809.JPG}}]]
+
+3. Row wire!
+
+[[http://4.bp.blogspot.com/-tikfBavzvMU/TVqaP9pLS1I/AAAAAAAAAGE/IQzGzZqzTRw/s1600/IMG_2853.JPG|{{http://4.bp.blogspot.com/-tikfBavzvMU/TVqaP9pLS1I/AAAAAAAAAGE/IQzGzZqzTRw/s320/IMG_2853.JPG}}]]
+
+4. More to follow!
