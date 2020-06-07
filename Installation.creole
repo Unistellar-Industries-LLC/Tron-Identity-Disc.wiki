@@ -1,11 +1,10 @@
-[[http://1.bp.blogspot.com/-xlQ-o0O_zus/ToU1mD9dVXI/AAAAAAAAASY/1LsJPDgri-M/s1600/prepped%2Band%2Bswitch%2Binstalled.JPG|{{http://1.bp.blogspot.com/-xlQ-o0O_zus/ToU1mD9dVXI/AAAAAAAAASY/1LsJPDgri-M/s320/prepped%2Band%2Bswitch%2Binstalled.JPG|Disc Prepped and Switch Installed}}
-]]
+{{http://1.bp.blogspot.com/-xlQ-o0O_zus/ToU1mD9dVXI/AAAAAAAAASY/1LsJPDgri-M/s320/prepped%2Band%2Bswitch%2Binstalled.JPG|Disc Prepped and Switch Installed}}
 
 The 2 battery holders in parallel (increases current without increasing voltage) are in series with one pole on the slider switch and also in series with the blade SMD strip and the tactile/momentary switch.
 
 The remaining 1 battery holder is in series with the other pole on the switch and the inner-C rings SMD strip.
 
-[[http://1.bp.blogspot.com/-Z9RTSCbW2kI/ToU6th4btWI/AAAAAAAAASs/9GJEG1gbjUc/s1600/battery%2Bholders.JPG|{{http://1.bp.blogspot.com/-Z9RTSCbW2kI/ToU6th4btWI/AAAAAAAAASs/9GJEG1gbjUc/s320/battery%2Bholders.JPG|Battery Holders Installed}}]]
+{{http://1.bp.blogspot.com/-Z9RTSCbW2kI/ToU6th4btWI/AAAAAAAAASs/9GJEG1gbjUc/s320/battery%2Bholders.JPG|Battery Holders Installed}}
 
 It is really that simple… here is another way to follow the wiring…
 
