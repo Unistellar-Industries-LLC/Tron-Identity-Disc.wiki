@@ -1,0 +1,64 @@
+==Programming==
+The Arduino Nano is preprogrammed or alternatively you can get a free standard mini-USB cable which is required to upload sketches.
+
+===Software=== 
+To reprogram the microcontroller you will need an IDE (Integrated Development Environment) ([[http://sourceforge.net/projects/winavr/|Windows]], [[http://www.obdev.at/products/crosspack/download.html|Mac OS X]], or [[http://packages.ubuntu.com/lucid/avr-libc|Linux]]).  The source code is available [[https://bitbucket.org/orpex/identity-disc/src|here]].
+
+If you are on Windows you need to check what COM port the USB cable loaded 
+as. This might change every time you connect it. Go to the Device Manger from 
+Control Panel. Expand the Ports (COM & LPT) section and see what is next to 
+the “Prolific USB-to-Serial” line. It should be COM5, COM6, or some other 
+number. You need to open the Makefile in a text editor and  edit the line that 
+begins with AVRDUDEFLAGS. At the end you need to change “/dev/ttyUSB0” to 
+“COM5” or whatever you saw in the previous steps.
+There is a bug with the driver that causes the cable not work with any COM 
+port larger than COM5, so if your computer assigns something larger to it, you 
+have to manually change it. 
+
+Mac users need to check /dev for a device like /dev/cu.PL2303-0000211A Using 
+the terminal, list the files in the /dev folder, you should see a file like 
+cu.PL2303-0000211A the last 4 numbers will change depending on which port 
+you plug it into. You need to open the Makefile in a text editor and  edit the line 
+that begins with AVRDUDEFLAGS. At the end you need to change 
+“/dev/ttyUSB0” to “/dev/cu.PL2303-0000211A” or whatever you saw in the 
+the /dev directory.
+If you are on Mac you might have to give yourself write access to the Code 
+folder on your hard drive:
+#Select the Code folder in the Finder.
+#From the File menu, choose Show.
+#Choose Ownership and Permissions.
+#Change the permissions to give yourself read and write access.
+#Hit apply to enclosed items
+
+For Linux users, “/dev/ttyUSB0” should work.
+
+===Timing===
+First we set up the timer we are going to use and the interrupt. TCCR0B sets the timer prescaler. This means the timer will increase by 1 every 64 ticks of the 14 MHz clock, which means the timer will increase about 230,000 times per second. The interrupt will fire every time the timer overflows (counts up to 255) and 230,000/256 is about 900 times per second that the interrupt will fire, or about once every 1 milliseconds.
+
+===Troubleshooting===
+If all goes well, one of the last lines should read “avrdude: --- bytes of 
+flash verified” where --- is some number. This means that avrdude has 
+successfully written the program onto the chip, and read it back.
+
+Symptom: You get an error that says
+avrdude: ser_open(): can't open device...
+Diagnosis: The COM port or Mac/Linux device 
+address is incorrect in the Makefile.
+
+Symptom: After typing make you get a message that 
+says:
+avrdude: AVR device not responding
+avrdude: initialization failed, rc=-1
+Diagnosis: This will happen if the Arduino is not powered, 
+or one of the programming cable wires is loose. 
+
+Symptom: You get
+avrdude: verification error; content mismatch
+Diagnosis: This means an error occurred while 
+transferring your program to the chip. Try running it 
+again. If the problem persists try a new battery.
+
+Symptom: When you try to program, it tries to write 
+the program but stops before it finishes.
+Diagnosis: This could indicate your battery is low. Try 
+a fresh one.
